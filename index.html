@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title> Pagina Informativa Inicio </title> 
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="./CSS/styles.css">
+
+        <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+        <script src="./JS/events.js" defer></script>
+    </head>
+    <body>
+        <header class="header">
+            <section class="header__menu">           
+                <button class="header__menu-button">
+                    <img class="header__menu-logo" src="./Media/menu-logo.svg" alt="Menu">
+                </button>
+                    <div class="menu" aria-hidden="true">
+                        <button class="menu__close" aria-label="Cerrar menú">✕</button>
+                        <nav class="menu__nav">
+                            <ul>
+                                <li><a href="index.html">Inicio</a></li>
+                                <li><a href="Buscador.html">Buscar</a></li>
+                            </ul>
+                         </nav>
+                    </div>
+            </section> 
+            <section class="header__logo">
+                <a href="./index.html" class="header__Logo-link">
+                    <img class="header__logo-img" src="./Media/mediaLogo.svg" alt="pageLogo">
+                </a>  
+            </section>                
+        </header>
+        <section class="main-content">
+            <h1 class="main-content__title">Bienvenido a la Página Informativa de Series y Películas</h1>
+            <p class="main-content__description">Explora información detallada sobre tus series y películas favoritas. Utiliza el buscador para encontrar sinopsis, fechas de emisión, estados y géneros de tus títulos preferidos.</p>
+        </section>
+    </body>
+</html>

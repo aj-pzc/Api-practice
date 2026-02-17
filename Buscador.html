@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title> Pagina Informativa </title> 
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="./CSS/styles.css">
+
+        <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+        <script src="./JS/events.js" defer></script>
+    </head>
+    <body>
+        <header class="header">
+            <section class="header__menu">           
+                <button class="header__menu-button">
+                    <img class="header__menu-logo" src="./Media/menu-logo.svg" alt="Menu">
+                </button>
+                    <div class="menu" aria-hidden="true">
+                        <button class="menu__close" aria-label="Cerrar menú">✕</button>
+                        <nav class="menu__nav">
+                            <ul>
+                                <li><a href="index.html">Inicio</a></li>
+                                <li><a href="Buscador.html">Buscar</a></li>
+                            </ul>
+                         </nav>
+                    </div>
+            </section> 
+            <section class="header__logo">
+                <a href="./index.html" class="header__Logo-link">
+                    <img class="header__logo-img" src="./Media/mediaLogo.svg" alt="pageLogo">
+                </a>  
+            </section>                
+        </header>
+
+        <div class="search-container">
+            <input type="text" id="movieSearch" placeholder="Busca Serie o Pelicula"/>
+            <button id="search-button">
+                BUSCAR
+            </button>
+        </div>
+
+        <div class="movieGrid" id="movieGrid">
+        </div>
+
+        <div class="modal" id="movieModal" style="display: none;">
+            <div class="modal__content">
+                <button class="modal__close" id="modalClose">✕</button>
+                <div class="modal__body">
+                    <img class="modal__poster" id="modalPoster" src="" alt="">
+                    <div class="modal__info">
+                        <h2 class="modal__title" id="modalTitle"></h2>
+                        <p class="modal__date"><strong>Fecha de emisión:</strong> <span id="modalDate"></span></p>
+                        <p class="modal__status"><strong>Estado:</strong> <span id="modalStatus"></span></p>
+                        <div class="modal__genres" id="modalGenres"></div>
+                        <p class="modal__synopsis" id="modalSynopsis"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
