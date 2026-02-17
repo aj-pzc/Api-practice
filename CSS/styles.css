@@ -198,8 +198,8 @@ body {
   color: #c2c2c2;
 }
 
-W #movieSearch {
-  border: 5px solid #c2B280;
+#movieSearch {
+  border: 5px solid #c2b280;
   height: 48px;
   width: 40%;
   font-size: 1.2rem;
